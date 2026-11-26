@@ -8,7 +8,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 TOKEN = os.getenv('BOT_TOKEN')
 ADMIN_ID = int(os.getenv('ADMIN_ID', '0'))
 DB = os.getenv('DB_PATH', 'atlantis.db')
-ASSETS = Path(__file__).parent / 'assets'
+ASSETS = Path(__file__).parent
 if not TOKEN:
     raise RuntimeError('Please set BOT_TOKEN environment variable')
 
